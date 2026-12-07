@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b2d">
+<title>Ruang Arah — Academic Journey</title>
+<style>
+:root{--bg:#0b1220;--panel:#111d30;--panel2:#17263d;--line:#293a54;--text:#edf3fb;--muted:#a8b6c9;--teal:#72d6c1;--gold:#e8c783;--blue:#8bb8ff;--rose:#e9a9ad;--radius:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 0%,#1b3150 0,transparent 34%),var(--bg);color:var(--text);font:15px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:var(--teal);text-decoration:none}button{font:inherit;cursor:pointer}.shell{display:grid;grid-template-columns:260px 1fr;min-height:100vh}.sidebar{background:#0d1727;border-right:1px solid var(--line);padding:26px 18px;position:sticky;top:0;height:100vh;overflow:auto}.brand{display:flex;align-items:center;gap:12px;margin:0 8px 28px}.brandmark{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--teal),#7ca8d9);display:grid;place-items:center;color:#0c1a2a;font-weight:900;font-size:20px}.brand strong{display:block;letter-spacing:.04em}.brand small{color:var(--muted);font-size:11px;letter-spacing:.12em;text-transform:uppercase}.navlabel{color:#70829b;font-size:10px;font-weight:800;letter-spacing:.16em;margin:22px 10px 8px;text-transform:uppercase}.navbtn{width:100%;display:flex;align-items:center;gap:11px;text-align:left;border:0;background:transparent;color:#b7c5d8;padding:11px 12px;border-radius:12px;margin:3px 0}.navbtn:hover,.navbtn.active{background:#1b2c43;color:white}.navbtn.active{box-shadow:inset 3px 0 var(--teal)}.navbtn span:first-child{width:22px;text-align:center}.side-note{margin:28px 5px 0;padding:14px;border:1px solid var(--line);border-radius:14px;color:var(--muted);font-size:12px}
+main{padding:34px clamp(18px,4vw,58px) 70px;max-width:1500px;width:100%;margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:30px}.crumb{color:var(--muted);font-size:13px}.top-actions{display:flex;gap:8px;flex-wrap:wrap}.pill{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--muted);font-size:12px;background:#111d30}.hero{position:relative;overflow:hidden;border:1px solid #344a63;border-radius:28px;padding:clamp(25px,5vw,54px);background:linear-gradient(120deg,#172c43,#14263b 58%,#20374a);margin-bottom:24px}.hero:after{content:"";position:absolute;width:330px;height:330px;border:1px solid #ffffff19;border-radius:50%;right:-80px;top:-100px;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff05}.eyebrow{color:var(--teal);text-transform:uppercase;letter-spacing:.18em;font-size:11px;font-weight:800}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.08;max-width:760px;margin:15px 0}.hero p{color:#c1d0e0;max-width:680px;margin:0 0 23px}.actions{display:flex;gap:10px;flex-wrap:wrap}.btn{border:1px solid #49617c;background:#203750;color:white;border-radius:12px;padding:10px 15px}.btn.primary{background:var(--teal);color:#0b1b2a;border-color:var(--teal);font-weight:800}.btn:hover{filter:brightness(1.08)}.section{display:none;animation:fade .25s ease}.section.active{display:block}@keyframes fade{from{opacity:.3;transform:translateY(5px)}to{opacity:1;transform:none}}.section-head{margin:34px 0 18px}.section-head h2{font-size:clamp(25px,3vw,36px);line-height:1.2;margin:6px 0}.section-head p{color:var(--muted);max-width:780px;margin:5px 0}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:15px}.card{grid-column:span 4;background:linear-gradient(145deg,#142238,#101b2d);border:1px solid var(--line);border-radius:var(--radius);padding:20px}.card.wide{grid-column:span 8}.card.full{grid-column:1/-1}.card.half{grid-column:span 6}.card h3{margin:5px 0 8px;font-size:18px}.card p,.card li{color:var(--muted)}.card ul{padding-left:19px;margin:8px 0}.tag{display:inline-flex;border:1px solid #38546a;color:var(--teal);border-radius:999px;padding:3px 9px;font-size:11px;font-weight:700}.metric{font-size:30px;font-weight:800;line-height:1.2;margin:9px 0}.muted{color:var(--muted)}.profile{display:flex;align-items:center;gap:15px}.avatar{width:54px;height:54px;border-radius:17px;display:grid;place-items:center;font-size:23px;font-weight:900;color:#0b1b2a;background:linear-gradient(135deg,var(--gold),#f1dcb0)}.avatar.j{background:linear-gradient(135deg,var(--teal),#9be4d4)}.course{display:flex;gap:13px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line)}.course:last-child{border:0}.course .num{width:32px;height:32px;border-radius:10px;background:#203650;color:var(--teal);display:grid;place-items:center;font-weight:800;flex:none}.course strong{display:block}.course small{color:var(--muted)}.bar{height:8px;border-radius:99px;background:#25364c;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),#83b7df);border-radius:99px}.checklist label{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid #26364b;color:#d4deea}.checklist input{accent-color:#72d6c1;margin-top:5px;transform:scale(1.15)}.notice{border-left:3px solid var(--gold);padding:12px 15px;background:#e8c78312;border-radius:0 12px 12px 0;color:#d8d4c9}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:14px}table{width:100%;border-collapse:collapse;min-width:560px}th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line)}th{background:#1a2a40;color:#dce8f5;font-size:12px}td{color:var(--muted)}tr:last-child td{border:0}.timeline{border-left:2px solid #38536c;margin:12px 0 0 8px;padding-left:20px}.step{position:relative;padding:0 0 21px}.step:before{content:"";position:absolute;left:-27px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px #72d6c120}.step strong{display:block}.resource{display:flex;justify-content:space-between;gap:15px;padding:13px 0;border-bottom:1px solid var(--line)}.resource:last-child{border:0}.resource a{white-space:nowrap}.footer{border-top:1px solid var(--line);margin-top:42px;padding-top:20px;color:#8192a8;font-size:12px}.mobilebar{display:none}.small{font-size:12px}.kicker{color:var(--gold);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+@media(max-width:900px){.shell{grid-template-columns:1fr}.sidebar{position:fixed;z-index:20;top:auto;bottom:0;left:0;right:0;height:auto;padding:8px 10px calc(8px + env(safe-area-inset-bottom));border-right:0;border-top:1px solid var(--line);display:flex;overflow-x:auto;gap:4px}.brand,.navlabel,.side-note{display:none}.navbtn{width:auto;min-width:max-content;display:flex;flex-direction:column;gap:1px;padding:7px 12px;margin:0;font-size:10px}.navbtn span:first-child{font-size:17px}.navbtn.active{box-shadow:inset 0 -3px var(--teal)}main{padding:20px 16px 110px}.topbar{margin-bottom:18px}.card{grid-column:span 6}.card.wide{grid-column:span 12}}
+@media(max-width:580px){.card,.card.half{grid-column:span 12}.hero{border-radius:20px}.top-actions .pill:nth-child(2){display:none}.grid{gap:11px}.card{padding:17px}}
+
+/* ===== Visual refresh: playful, personal, and subject-inspired ===== */
+:root{
+  --bg:#f3f6fb;--panel:#ffffff;--panel2:#edf3fb;--line:#dce5f0;
+  --text:#17263c;--muted:#65758b;--teal:#3979d8;--gold:#f0b95b;
+  --blue:#3979d8;--rose:#e9a9ad;--radius:22px;
+}
+body{background:radial-gradient(circle at 5% 0%,#e3edff 0,transparent 28%),radial-gradient(circle at 100% 15%,#e7f4ef 0,transparent 24%),var(--bg);color:var(--text)}
+a{color:#2868c4}
+.sidebar{background:#fff;border-right:1px solid #e1e8f1;box-shadow:8px 0 30px #203b5b08}
+.brandmark{background:linear-gradient(135deg,#3979d8,#91baff);color:white;box-shadow:0 8px 18px #3979d833}
+.brand strong{color:#1c2e48}
+.brand small{color:#8190a4}
+.navlabel{color:#91a0b3}
+.navbtn{color:#5c6d83}
+.navbtn:hover,.navbtn.active{background:#edf3fc;color:#214f91}
+.navbtn.active{box-shadow:inset 3px 0 #3979d8}
+.side-note{border-color:#e0e8f2;background:#f7f9fc;color:#718097}
+main{max-width:1580px}
+.crumb{color:#7c8ba0}
+.pill{border-color:#dce5f0;color:#64758c;background:#fff}
+.hero{border:0;border-radius:30px;padding:clamp(28px,5vw,58px);background:linear-gradient(118deg,#18345b,#24518a 58%,#3979d8);box-shadow:0 18px 40px #214d8224}
+.hero:after{border-color:#ffffff28;box-shadow:0 0 0 35px #ffffff0b,0 0 0 75px #ffffff08}
+.hero:before{content:"✳  ◫  ⌂";position:absolute;right:34px;bottom:25px;font-size:clamp(24px,4vw,46px);letter-spacing:13px;color:#ffffff35;transform:rotate(-8deg)}
+.eyebrow{color:#b9d5ff}
+.hero h1{letter-spacing:-.04em}
+.hero p{color:#d5e4f7}
+.btn{border:1px solid #d3dfed;background:#fff;color:#36516f;border-radius:14px;padding:11px 16px}
+.btn.primary{background:#bcd7ff;color:#16365f;border-color:#bcd7ff}
+.btn:hover{filter:brightness(.97);transform:translateY(-1px)}
+.card{background:#fff;border:1px solid #e0e8f1;box-shadow:0 8px 24px #1e3b5c08;border-radius:22px;padding:22px}
+.card h3{color:#20334d}
+.card p,.card li{color:#68788e}
+.tag{border-color:#d7e5f8;background:#f2f7ff;color:#316bb7}
+.metric{color:#244f86;letter-spacing:-.04em}
+.avatar{background:linear-gradient(135deg,#3979d8,#a8caff);color:white}
+.avatar.j{background:linear-gradient(135deg,#2d9b72,#a6dfc2);color:white}
+.course{border-color:#e9eef5}
+.course .num{background:#edf4ff;color:#3979d8}
+.bar{background:#e8eef6}
+.bar i{background:linear-gradient(90deg,#3979d8,#91baff)}
+.checklist label{border-color:#edf1f6;color:#43546b}
+.checklist input{accent-color:#3979d8}
+.notice{border-left-color:#e5b45c;background:#fff8e9;color:#77613b}
+th{background:#edf3fb;color:#38516f}
+td{color:#65758b}
+.timeline{border-color:#c8d8ec}
+.step:before{background:#3979d8;box-shadow:0 0 0 4px #3979d81c}
+.kicker{color:#8b6a31}
+.footer{border-color:#dce5f0;color:#8795a8}
+.resource{border-color:#e9eef5}
+.section-head h2{letter-spacing:-.035em;color:#20334d}
+.section-head p{color:#6b7b91}
+#home .card:nth-child(1){background:linear-gradient(145deg,#f2f7ff,#fff)}
+#home .card:nth-child(2){background:linear-gradient(145deg,#eff9f3,#fff)}
+#home .card:nth-child(3),#home .card:nth-child(4),#home .card:nth-child(5){background:linear-gradient(145deg,#fff,#f8fafd)}
+/* Ridho: architecture + civil engineering, blueprint blue */
+body.theme-ridho{--teal:#3979d8;--blue:#3979d8}
+body.theme-ridho .hero{background:linear-gradient(120deg,#102c50,#1d4d85 62%,#5793e2)}
+body.theme-ridho .hero:before{content:"⌂  ◫  △  ━";font-size:clamp(27px,4vw,48px);letter-spacing:12px}
+body.theme-ridho .eyebrow{color:#c5dcff}
+body.theme-ridho .tag{background:#edf4ff;color:#316bb7;border-color:#d7e5f8}
+body.theme-ridho .course .num{background:#edf4ff;color:#3979d8}
+body.theme-ridho .bar i{background:linear-gradient(90deg,#3979d8,#a6caff)}
+body.theme-ridho .navbtn.active{box-shadow:inset 3px 0 #3979d8}
+/* Jupril: forest, ecology + environmental engineering, leafy green */
+body.theme-jupril{--teal:#2d956d;--blue:#2d956d}
+body.theme-jupril .hero{background:linear-gradient(120deg,#123d35,#17644e 58%,#4a9c70)}
+body.theme-jupril .hero:before{content:"❧  ♧  ✳  ◌";font-size:clamp(27px,4vw,48px);letter-spacing:10px}
+body.theme-jupril .eyebrow{color:#c5f1d9}
+body.theme-jupril .tag{background:#eef9f2;color:#287b5c;border-color:#d7eee0}
+body.theme-jupril .course .num{background:#edf8f1;color:#2d956d}
+body.theme-jupril .bar i{background:linear-gradient(90deg,#2d956d,#a4dfba)}
+body.theme-jupril .navbtn.active{box-shadow:inset 3px 0 #2d956d}
+body.theme-jupril .checklist input{accent-color:#2d956d}
+@media(max-width:900px){
+ .sidebar{background:#fff;box-shadow:0 -8px 24px #1e3b5c0d}
+ .navbtn.active{box-shadow:inset 0 -3px #3979d8}
+ body.theme-jupril .navbtn.active{box-shadow:inset 0 -3px #2d956d}
+}
+@media(max-width:580px){
+ .hero{padding:27px 22px;border-radius:24px}
+ .hero:before{right:18px;bottom:13px;font-size:25px;opacity:.7}
+ .card{padding:18px}
+}
+
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <div class="brand"><div class="brandmark">R</div><div><strong>RUANG ARAH</strong><small>Academic Journey</small></div></div>
+  <div class="navlabel">Beranda</div>
+  <button class="navbtn active" data-page="home"><span>⌂</span>Beranda</button>
+  <div class="navlabel">Jalur personal</div>
+  <button class="navbtn" data-page="ridho"><span>▱</span>Ridho · Arsitektur</button>
+  <button class="navbtn" data-page="jupril"><span>⌁</span>Jupril · Lingkungan</button>
+  <div class="navlabel">Belajar bersama</div>
+  <button class="navbtn" data-page="fondasi"><span>＋</span>Fondasi akademik</button>
+  <button class="navbtn" data-page="roadmap"><span>◷</span>Roadmap & jadwal</button>
+  <button class="navbtn" data-page="seleksi"><span>◎</span>Strategi seleksi</button>
+  <button class="navbtn" data-page="kampus"><span>⌂</span>Kampus tujuan</button>
+  <button class="navbtn" data-page="resources"><span>↗</span>Sumber belajar</button>
+  <div class="side-note">Ruang belajar dua orang, dua tujuan, satu semangat untuk bertumbuh. Simpan progres secara berkala di perangkat masing-masing.</div>
+</aside>
+<main>
+  <div class="topbar"><div class="crumb">Ruang Arah <span style="color:#53677f">/</span> <span id="crumb">Beranda</span></div><div class="top-actions"><span class="pill">Kelas XI → XII</span><span class="pill">Jawa Timur · Indonesia</span></div></div>
+
+  <section class="section active" id="home">
+    <div class="hero">
+      <div class="eyebrow">Your academic journey starts here</div>
+      <h1>Dua arah. Empat kemungkinan. Satu langkah setiap hari.</h1>
+      <p>Ruang Arah adalah pusat belajar dan perencanaan kuliah untuk Ridho dan Jupril—membantu kalian menjembatani pelajaran Soshum dengan bidang yang ingin dituju.</p>
+      <div class="actions"><button class="btn primary" onclick="go('ridho')">Jelajahi jalur Ridho ↗</button><button class="btn" onclick="go('jupril')">Jelajahi jalur Jupril ↗</button></div>
+    </div>
+    <div class="grid">
+      <div class="card half"><div class="profile"><div class="avatar">R</div><div><span class="tag">Pihak 01</span><h3 style="margin:4px 0 0">Ridho</h3><small class="muted">Prioritas: Arsitektur</small></div></div><p>Alternatif: Teknik Sipil. Fokus pada matematika, fisika, desain ruang, gambar teknik, dan konstruksi.</p><button class="btn" onclick="go('ridho')">Buka ruang Ridho →</button></div>
+      <div class="card half"><div class="profile"><div class="avatar j">J</div><div><span class="tag">Pihak 02</span><h3 style="margin:4px 0 0">Jupril</h3><small class="muted">Prioritas: Teknik Lingkungan</small></div></div><p>Alternatif: Kehutanan. Fokus pada matematika, kimia, biologi, ekologi, dan pemetaan.</p><button class="btn" onclick="go('jupril')">Buka ruang Jupril →</button></div>
+      <div class="card"><div class="kicker">Prinsip utama</div><div class="metric">Bukan mustahil.</div><p>Latar Soshum bukan vonis. Kalian tetap perlu mengejar fondasi sains dan memeriksa syarat penerimaan setiap tahun.</p></div>
+      <div class="card"><div class="kicker">Strategi</div><div class="metric">Belajar terarah.</div><p>Utamakan materi yang relevan dengan program studi, bukan mengejar semua materi IPA sekaligus.</p></div>
+      <div class="card"><div class="kicker">Tujuan</div><div class="metric">Siap kuliah.</div><p>Persiapan bukan hanya untuk lolos seleksi, tetapi juga agar lebih siap mengikuti perkuliahan.</p></div>
+      <div class="card full"><h3>Mulai dari mana?</h3><div class="grid">
+        <div class="card"><span class="tag">01 · Kenali</span><h3>Pahami jurusan</h3><p>Pelajari isi kuliah, tugas, tantangan, dan prospek setiap program studi.</p></div>
+        <div class="card"><span class="tag">02 · Bangun</span><h3>Kejar fondasi</h3><p>Perkuat matematika dan materi sains sesuai jalur masing-masing.</p></div>
+        <div class="card"><span class="tag">03 · Persiapkan</span><h3>Rancang seleksi</h3><p>Jaga rapor, latihan UTBK, dan pantau ketentuan kampus.</p></div>
+      </div></div>
+    </div>
+  </section>
+
+  <section class="section" id="ridho">
+    <div class="hero"><div class="eyebrow">Personal learning track · 01</div><h1>Ruang Ridho</h1><p>Arsitektur sebagai tujuan utama, Teknik Sipil sebagai alternatif. Bangun kemampuan merancang ruang sekaligus memahami bagaimana bangunan dan infrastruktur diwujudkan.</p><div class="actions"><span class="pill">Prioritas · Arsitektur</span><span class="pill">Alternatif · Teknik Sipil</span></div></div>
+    <div class="section-head"><div class="kicker">Arah akademik</div><h2>Dari ide menjadi ruang nyata.</h2><p>Arsitektur menggabungkan desain, fungsi, manusia, lingkungan, dan aspek teknis. Teknik Sipil lebih menekankan rekayasa struktur dan infrastruktur.</p></div>
+    <div class="grid">
+      <div class="card half"><span class="tag">Pilihan utama</span><h3>Arsitektur</h3><p>Mempelajari perancangan bangunan dan ruang dengan mempertimbangkan fungsi, estetika, kenyamanan, keamanan, struktur, dan lingkungan.</p><ul><li>Studio perancangan</li><li>Denah, tampak, potongan</li><li>Geometri dan proporsi</li><li>Material dan fisika bangunan</li><li>Model fisik dan digital</li></ul></div>
+      <div class="card half"><span class="tag">Pilihan alternatif</span><h3>Teknik Sipil</h3><p>Mempelajari perencanaan, pembangunan, dan pemeliharaan infrastruktur seperti gedung, jalan, jembatan, fondasi, serta sistem air.</p><ul><li>Statika dan mekanika bahan</li><li>Struktur beton dan baja</li><li>Geoteknik dan fondasi</li><li>Hidrologi dan transportasi</li><li>Manajemen konstruksi</li></ul></div>
+      <div class="card full"><h3>Kurikulum belajar Ridho</h3>
+        <div class="course"><div class="num">1</div><div><strong>Matematika — prioritas tinggi</strong><small>Aljabar, persamaan, fungsi, grafik, geometri, trigonometri, vektor, limit, turunan, integral dasar.</small></div></div>
+        <div class="course"><div class="num">2</div><div><strong>Fisika — prioritas tinggi</strong><small>Besaran dan satuan, vektor, gerak, Hukum Newton, gaya, keseimbangan, usaha-energi, tekanan, fluida, elastisitas.</small></div></div>
+        <div class="course"><div class="num">3</div><div><strong>Gambar teknik dan visualisasi</strong><small>Jenis garis, skala, denah, tampak, potongan, perspektif, simbol arsitektur, pemodelan 3D.</small></div></div>
+        <div class="course"><div class="num">4</div><div><strong>Dasar konstruksi dan material</strong><small>Jenis material, sistem bangunan, pengantar beton dan baja, fondasi, serta konsep struktur.</small></div></div>
+        <div class="course"><div class="num">5</div><div><strong>Perangkat digital</strong><small>Mulai dari SketchUp untuk model 3D atau AutoCAD untuk gambar 2D. Kuasai satu terlebih dahulu.</small></div></div>
+      </div>
+      <div class="card half"><h3>Modal dari Soshum</h3><ul><li>Geografi: lokasi, iklim, dan kondisi tapak.</li><li>Sosiologi: kebutuhan dan perilaku pengguna.</li><li>Ekonomi: biaya dan kelayakan proyek.</li><li>Sejarah: konteks budaya dan arsitektur.</li><li>Informatika: perangkat digital dan data.</li></ul></div>
+      <div class="card half"><h3>Proyek portofolio awal</h3><ul><li>Gambar denah rumah sederhana.</li><li>Buat tampak depan dan potongan.</li><li>Rancang ruang publik kecil.</li><li>Dokumentasikan proses revisi.</li><li>Jelaskan fungsi dan alasan desain.</li></ul></div>
+      <div class="card full"><h3>Target capaian Ridho</h3><div class="checklist" id="check-ridho">
+        <label><input type="checkbox"> Menguasai aljabar dan persamaan</label><label><input type="checkbox"> Memahami fungsi dan grafik</label><label><input type="checkbox"> Menguasai geometri dan trigonometri</label><label><input type="checkbox"> Memahami mekanika dan gaya dasar</label><label><input type="checkbox"> Mampu membuat denah, tampak, dan potongan</label><label><input type="checkbox"> Menyelesaikan dua proyek desain sederhana</label><label><input type="checkbox"> Mengenal AutoCAD atau SketchUp</label><label><input type="checkbox"> Rutin latihan Penalaran Matematika UTBK</label><label><input type="checkbox"> Memiliki daftar kampus dan pilihan prodi</label>
+      </div><div class="bar"><i id="bar-ridho" style="width:0%"></i></div><small class="muted" id="count-ridho">0 dari 9 target selesai · progres tersimpan di browser perangkat ini</small></div>
+    </div>
+  </section>
+
+  <section class="section" id="jupril">
+    <div class="hero"><div class="eyebrow">Personal learning track · 02</div><h1>Ruang Jupril</h1><p>Teknik Lingkungan sebagai tujuan utama, Kehutanan sebagai alternatif. Bangun fondasi sains untuk memahami dan mengelola persoalan lingkungan serta sumber daya alam.</p><div class="actions"><span class="pill">Prioritas · Teknik Lingkungan</span><span class="pill">Alternatif · Kehutanan</span></div></div>
+    <div class="section-head"><div class="kicker">Arah akademik</div><h2>Dari memahami alam menjadi solusi.</h2><p>Teknik Lingkungan memakai pendekatan rekayasa untuk mengatasi persoalan lingkungan. Kehutanan berfokus pada ekosistem hutan, konservasi, dan pengelolaan sumber daya hutan.</p></div>
+    <div class="grid">
+      <div class="card half"><span class="tag">Pilihan utama</span><h3>Teknik Lingkungan</h3><p>Memakai ilmu teknik untuk melindungi lingkungan dan kesehatan masyarakat.</p><ul><li>Pengolahan air bersih dan air limbah</li><li>Kimia lingkungan</li><li>Pencemaran udara, air, tanah</li><li>Pengelolaan sampah</li><li>Hidrologi dan rekayasa lingkungan</li></ul></div>
+      <div class="card half"><span class="tag">Pilihan alternatif</span><h3>Kehutanan</h3><p>Mempelajari ekosistem hutan, keanekaragaman hayati, konservasi, dan pengelolaan hutan berkelanjutan.</p><ul><li>Ekologi dan botani</li><li>Silvikultur dan konservasi</li><li>Inventarisasi hutan</li><li>GIS dan penginderaan jauh</li><li>Sosial dan pengelolaan hutan</li></ul></div>
+      <div class="card full"><h3>Kurikulum belajar Jupril</h3>
+        <div class="course"><div class="num">1</div><div><strong>Matematika — prioritas tinggi</strong><small>Aljabar, persamaan, fungsi, grafik, persentase, statistika, peluang, trigonometri, kalkulus dasar.</small></div></div>
+        <div class="course"><div class="num">2</div><div><strong>Kimia — prioritas tinggi untuk Teknik Lingkungan</strong><small>Atom, tabel periodik, ikatan, reaksi, stoikiometri, larutan, konsentrasi, asam-basa, pH, redoks.</small></div></div>
+        <div class="course"><div class="num">3</div><div><strong>Biologi dan ekologi — prioritas tinggi untuk Kehutanan</strong><small>Sel, klasifikasi, botani, keanekaragaman hayati, ekosistem, rantai makanan, siklus biogeokimia, konservasi.</small></div></div>
+        <div class="course"><div class="num">4</div><div><strong>Fisika dasar</strong><small>Besaran, pengukuran, tekanan, fluida, suhu, kalor, energi, dan listrik dasar.</small></div></div>
+        <div class="course"><div class="num">5</div><div><strong>Geografi, GIS, dan data spasial</strong><small>Peta topografi, koordinat, kontur, penginderaan jauh, penggunaan lahan, dan pengantar QGIS.</small></div></div>
+      </div>
+      <div class="card half"><h3>Modal dari Soshum</h3><ul><li>Geografi: wilayah, bentang alam, dan DAS.</li><li>Sosiologi: dampak lingkungan terhadap masyarakat.</li><li>Ekonomi: sumber daya dan keberlanjutan.</li><li>Informatika: pengolahan data.</li><li>Bahasa Inggris: literatur ilmiah.</li></ul></div>
+      <div class="card half"><h3>Proyek portofolio awal</h3><ul><li>Audit sampah di lingkungan sekolah.</li><li>Observasi vegetasi dan ruang hijau.</li><li>Kajian sederhana kualitas lingkungan berbasis data tepercaya.</li><li>Peta penggunaan lahan sederhana.</li><li>Laporan hasil observasi dan rekomendasi.</li></ul></div>
+      <div class="card full"><h3>Target capaian Jupril</h3><div class="checklist" id="check-jupril">
+        <label><input type="checkbox"> Menguasai aljabar dan fungsi</label><label><input type="checkbox"> Memahami kimia dasar dan larutan</label><label><input type="checkbox"> Memahami pH dan reaksi kimia</label><label><input type="checkbox"> Menguasai biologi dan ekologi dasar</label><label><input type="checkbox"> Memahami fisika dan fluida dasar</label><label><input type="checkbox"> Mengenal GIS atau QGIS</label><label><input type="checkbox"> Menyelesaikan dua proyek lingkungan</label><label><input type="checkbox"> Memahami pengolahan air dan pengelolaan hutan</label><label><input type="checkbox"> Rutin latihan Penalaran Matematika UTBK</label><label><input type="checkbox"> Memiliki daftar kampus dan pilihan prodi</label>
+      </div><div class="bar"><i id="bar-jupril" style="width:0%"></i></div><small class="muted" id="count-jupril">0 dari 10 target selesai · progres tersimpan di browser perangkat ini</small></div>
+    </div>
+  </section>
+
+  <section class="section" id="fondasi">
+    <div class="section-head"><div class="kicker">Shared learning space</div><h2>Fondasi akademik bersama</h2><p>Materi yang perlu dibangun dari dasar. Kedalaman belajar tiap orang berbeda, jadi gunakan jalur personal untuk menentukan prioritas.</p></div>
+    <div class="grid">
+      <div class="card half"><span class="tag">Wajib untuk keduanya</span><h3>Matematika</h3><ul><li>Operasi bilangan dan pecahan</li><li>Aljabar dan persamaan</li><li>Fungsi dan grafik</li><li>Geometri dan trigonometri</li><li>Statistika dasar</li><li>Vektor dan kalkulus pengantar</li></ul></div>
+      <div class="card half"><span class="tag">Wajib sesuai kebutuhan</span><h3>Fisika</h3><ul><li>Besaran dan satuan</li><li>Vektor dan gerak</li><li>Gaya dan Hukum Newton</li><li>Usaha dan energi</li><li>Tekanan dan fluida</li><li>Elastisitas dan kalor</li></ul></div>
+      <div class="card half"><span class="tag">Fokus Jupril</span><h3>Kimia</h3><ul><li>Struktur atom dan ikatan</li><li>Persamaan reaksi</li><li>Stoikiometri</li><li>Larutan dan konsentrasi</li><li>Asam-basa dan pH</li><li>Kimia lingkungan</li></ul></div>
+      <div class="card half"><span class="tag">Fokus Jupril</span><h3>Biologi</h3><ul><li>Sel dan klasifikasi</li><li>Botani dasar</li><li>Ekosistem dan populasi</li><li>Keanekaragaman hayati</li><li>Siklus biogeokimia</li><li>Konservasi</li></ul></div>
+      <div class="card half"><span class="tag">Fokus Ridho</span><h3>Gambar dan ruang</h3><ul><li>Skala dan pengukuran</li><li>Denah, tampak, potongan</li><li>Perspektif dan proporsi</li><li>Komposisi ruang</li><li>Material bangunan</li><li>Model 3D</li></ul></div>
+      <div class="card half"><span class="tag">Berguna untuk keduanya</span><h3>Data dan pemetaan</h3><ul><li>Excel dan grafik</li><li>Membaca tabel ilmiah</li><li>Koordinat dan skala peta</li><li>Pengantar GIS</li><li>Literasi Bahasa Inggris</li><li>Penulisan laporan</li></ul></div>
+      <div class="card full"><div class="notice"><strong>Urutan belajar yang disarankan:</strong> pastikan aritmetika, pecahan, aljabar, satuan, dan grafik sudah cukup kuat sebelum masuk ke kalkulus, mekanika, stoikiometri, atau analisis yang lebih rumit.</div></div>
+    </div>
+  </section>
+
+  <section class="section" id="roadmap">
+    <div class="section-head"><div class="kicker">Plan the process</div><h2>Roadmap kelas XI sampai XII</h2><p>Roadmap ini bersifat fleksibel. Sesuaikan dengan kalender sekolah, tahun kelulusan, dan jadwal resmi seleksi.</p></div>
+    <div class="grid">
+      <div class="card wide"><h3>Empat fase perjalanan</h3><div class="timeline">
+        <div class="step"><strong>Fase 01 · Pemetaan kemampuan</strong><span class="muted">Ukur kemampuan matematika, petakan materi IPA yang belum dikuasai, kenali kurikulum prodi, dan lakukan tes awal UTBK.</span></div>
+        <div class="step"><strong>Fase 02 · Penguatan fondasi</strong><span class="muted">Belajar matematika dan sains secara bertahap, mulai satu perangkat lunak, dan kerjakan proyek sederhana.</span></div>
+        <div class="step"><strong>Fase 03 · Persiapan seleksi</strong><span class="muted">Evaluasi rapor, pantau eligible, riset daya tampung, latihan UTBK, dan susun daftar kampus.</span></div>
+        <div class="step"><strong>Fase 04 · Seleksi dan transisi</strong><span class="muted">Ikuti jalur yang tersedia, siapkan administrasi, lalu perdalam materi dasar sesuai prodi yang diterima.</span></div>
+      </div></div>
+      <div class="card"><h3>Ritme belajar</h3><div class="metric">60–90 <span class="small muted">menit/hari</span></div><p>Mulai dari target realistis. Konsistensi lebih berguna daripada jadwal berat yang cepat ditinggalkan.</p><div class="notice">Saat ujian sekolah, kurangi sesi tambahan dan prioritaskan tanggung jawab akademik utama.</div></div>
+      <div class="card full"><h3>Contoh jadwal mingguan</h3><div class="tablewrap"><table><thead><tr><th>Hari</th><th>Ridho</th><th>Jupril</th></tr></thead><tbody>
+        <tr><td>Senin</td><td>Matematika: aljabar/fungsi</td><td>Matematika: aljabar/fungsi</td></tr>
+        <tr><td>Selasa</td><td>Fisika: mekanika dasar</td><td>Kimia: konsep dasar</td></tr>
+        <tr><td>Rabu</td><td>Geometri dan trigonometri</td><td>Biologi dan ekologi</td></tr>
+        <tr><td>Kamis</td><td>Gambar teknik/desain</td><td>Fisika dan fluida</td></tr>
+        <tr><td>Jumat</td><td>Latihan UTBK</td><td>Latihan UTBK</td></tr>
+        <tr><td>Sabtu</td><td>Proyek desain/konstruksi</td><td>GIS/proyek lingkungan</td></tr>
+        <tr><td>Minggu</td><td>Evaluasi dan pengulangan</td><td>Evaluasi dan pengulangan</td></tr>
+      </tbody></table></div></div>
+      <div class="card half"><h3>Format sesi 60 menit</h3><ul><li>20 menit memahami konsep</li><li>25 menit latihan soal</li><li>10 menit evaluasi kesalahan</li><li>5 menit mencatat kesimpulan</li></ul></div>
+      <div class="card half"><h3>Proyek bersama</h3><ul><li>Audit lingkungan sekolah</li><li>Konsep ruang publik ramah lingkungan</li><li>Kajian drainase dan air hujan</li></ul></div>
+    </div>
+  </section>
+
+  <section class="section" id="seleksi">
+    <div class="section-head"><div class="kicker">University admission</div><h2>Strategi masuk perguruan tinggi</h2><p>Persyaratan bisa berubah setiap tahun. Jadikan informasi resmi tahun seleksi kalian sebagai acuan final, bukan aturan tahun sebelumnya.</p></div>
+    <div class="grid">
+      <div class="card"><span class="tag">Jalur prestasi</span><h3>SNBP</h3><p>Seleksi berdasarkan prestasi akademik dan komponen pendukung sesuai ketentuan nasional dan kebijakan PTN.</p><ul><li>Jaga konsistensi rapor.</li><li>Pahami pemeringkatan dan kuota eligible.</li><li>Periksa mata pelajaran pendukung prodi.</li><li>Perhatikan ketentuan portofolio bila ada.</li></ul></div>
+      <div class="card"><span class="tag">Jalur tes</span><h3>SNBT</h3><p>Persiapkan kemampuan penalaran, literasi, dan matematika sesuai format UTBK pada tahun seleksi.</p><ul><li>Penalaran umum.</li><li>Pengetahuan dan pemahaman umum.</li><li>Pemahaman bacaan dan menulis.</li><li>Pengetahuan kuantitatif.</li><li>Literasi Indonesia dan Inggris.</li><li>Penalaran matematika.</li></ul></div>
+      <div class="card"><span class="tag">Alternatif</span><h3>Seleksi Mandiri</h3><p>Ketentuan ditentukan masing-masing kampus. Ada jalur berbasis tes, nilai UTBK, rapor, prestasi, atau kombinasi.</p><ul><li>Periksa persyaratan prodi.</li><li>Periksa jadwal dan biaya.</li><li>Siapkan dokumen.</li><li>Bandingkan pilihan secara realistis.</li></ul></div>
+      <div class="card full"><h3>Hal penting untuk lintas minat</h3><div class="notice">Latar Soshum tidak otomatis menutup kesempatan mendaftar program studi tersebut. Namun, kelayakan peserta, mata pelajaran pendukung, portofolio, dan persyaratan khusus harus dicek pada aturan resmi tahun seleksi serta masing-masing PTN.</div><p>SNBT bukan tes khusus Fisika, Kimia, atau Biologi. Meski demikian, fondasi sains tetap penting untuk kesiapan kuliah. Jangan mengorbankan latihan UTBK demi hanya mengejar materi IPA.</p></div>
+      <div class="card half"><h3>Strategi rapor</h3><ul><li>Jaga semua nilai pelajaran.</li><li>Ketahui posisi akademik di sekolah.</li><li>Diskusikan PDSS dan eligible dengan sekolah.</li><li>Bangun prestasi yang relevan dan autentik.</li></ul></div>
+      <div class="card half"><h3>Strategi UTBK</h3><ul><li>Lakukan tes diagnostik.</li><li>Latihan terjadwal.</li><li>Catat pola kesalahan.</li><li>Tryout dengan batas waktu.</li><li>Evaluasi skor dan akurasi.</li></ul></div>
+    </div>
+  </section>
+
+  <section class="section" id="kampus">
+    <div class="section-head"><div class="kicker">Explore campuses</div><h2>Kampus tujuan di Jawa Timur</h2><p>Daftar awal untuk ditelusuri. Periksa kembali ketersediaan program studi, jalur, daya tampung, dan ketentuan tahun penerimaan kalian.</p></div>
+    <div class="grid">
+      <div class="card half"><span class="tag">Surabaya</span><h3>Institut Teknologi Sepuluh Nopember (ITS)</h3><p>Relevan untuk Ridho dan Jupril.</p><ul><li>Arsitektur</li><li>Teknik Sipil</li><li>Teknik Lingkungan</li></ul><a href="https://www.its.ac.id/" target="_blank" rel="noopener">Website ITS ↗</a> · <a href="https://www.its.ac.id/admission/" target="_blank" rel="noopener">Penerimaan ↗</a></div>
+      <div class="card half"><span class="tag">Malang</span><h3>Universitas Brawijaya (UB)</h3><p>Relevan untuk keempat minat, termasuk Kehutanan.</p><ul><li>Arsitektur</li><li>Teknik Sipil</li><li>Teknik Lingkungan</li><li>Kehutanan</li></ul><a href="https://www.ub.ac.id/" target="_blank" rel="noopener">Website UB ↗</a> · <a href="https://selma.ub.ac.id/" target="_blank" rel="noopener">Penerimaan ↗</a></div>
+      <div class="card half"><span class="tag">Surabaya</span><h3>UPN Veteran Jawa Timur</h3><p>Alternatif untuk Ridho dan Jupril pada bidang bangunan dan lingkungan.</p><ul><li>Arsitektur</li><li>Teknik Sipil</li><li>Teknik Lingkungan</li></ul><a href="https://www.upnjatim.ac.id/" target="_blank" rel="noopener">Website UPN ↗</a> · <a href="https://ppmb.upnjatim.ac.id/" target="_blank" rel="noopener">Penerimaan ↗</a></div>
+      <div class="card half"><span class="tag">Malang</span><h3>Politeknik Negeri Malang</h3><p>Alternatif vokasi untuk minat konstruksi Ridho.</p><ul><li>Teknologi Rekayasa Konstruksi Jalan dan Jembatan</li><li>Manajemen Rekayasa Konstruksi</li><li>Program D-III bidang Teknik Sipil</li></ul><a href="https://www.polinema.ac.id/" target="_blank" rel="noopener">Website Polinema ↗</a></div>
+      <div class="card full"><h3>Cara membandingkan kampus</h3><ul><li>Kurikulum dan mata kuliah.</li><li>Akreditasi program studi.</li><li>Laboratorium dan fasilitas lapangan.</li><li>Penelitian, magang, dan kerja sama.</li><li>Biaya kuliah dan biaya hidup.</li><li>Lokasi dan kesiapan merantau.</li></ul><p class="muted small">Daftar ini bukan pemeringkatan dan tidak menjamin semua jalur tersedia pada tahun seleksi mendatang.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="resources">
+    <div class="section-head"><div class="kicker">Learning library</div><h2>Sumber belajar pilihan</h2><p>Mulai dari beberapa sumber yang konsisten. Gunakan materi sesuai urutan dan jangan berpindah-pindah sumber tanpa tujuan.</p></div>
+    <div class="grid">
+      <div class="card full">
+        <div class="resource"><div><strong>Khan Academy</strong><div class="muted small">Matematika, fisika, kimia, dan biologi dasar.</div></div><a href="https://www.khanacademy.org/" target="_blank" rel="noopener">Buka ↗</a></div>
+        <div class="resource"><div><strong>Portal SNPMB</strong><div class="muted small">Informasi resmi SNBP, SNBT, jadwal, dan ketentuan.</div></div><a href="https://snpmb.id/" target="_blank" rel="noopener">Buka ↗</a></div>
+        <div class="resource"><div><strong>Autodesk</strong><div class="muted small">Referensi perangkat lunak gambar teknik dan desain.</div></div><a href="https://www.autodesk.com/" target="_blank" rel="noopener">Buka ↗</a></div>
+        <div class="resource"><div><strong>SketchUp</strong><div class="muted small">Pemodelan ruang dan bangunan tiga dimensi.</div></div><a href="https://www.sketchup.com/" target="_blank" rel="noopener">Buka ↗</a></div>
+        <div class="resource"><div><strong>QGIS</strong><div class="muted small">Pemetaan digital dan analisis spasial.</div></div><a href="https://qgis.org/" target="_blank" rel="noopener">Buka ↗</a></div>
+        <div class="resource"><div><strong>Microsoft Excel</strong><div class="muted small">Pengolahan data, tabel, grafik, dan perhitungan.</div></div><a href="https://www.microsoft.com/microsoft-365/excel" target="_blank" rel="noopener">Buka ↗</a></div>
+      </div>
+      <div class="card half"><h3>Tips belajar</h3><ul><li>Pahami konsep sebelum rumus.</li><li>Kerjakan latihan setelah belajar.</li><li>Catat kesalahan dan perbaikannya.</li><li>Ulangi materi secara berkala.</li><li>Gunakan sumber resmi untuk seleksi.</li></ul></div>
+      <div class="card half"><h3>Catatan penggunaan</h3><p>Website ini merupakan panduan belajar awal, bukan pengganti kurikulum resmi kampus atau pengumuman penerimaan mahasiswa baru.</p><p class="muted small">Periksa ulang informasi seleksi pada tahun pendaftaran kalian.</p></div>
+    </div>
+  </section>
+
+  <div class="footer">RUANG ARAH · ACADEMIC JOURNEY<br>Dirancang untuk Ridho & Jupril. Progres checklist tersimpan secara lokal di browser masing-masing perangkat, bukan tersinkron otomatis antar pengguna.</div>
+</main>
+</div>
+<script>
+const labels={home:"Beranda",ridho:"Jalur Ridho",jupril:"Jalur Jupril",fondasi:"Fondasi akademik",roadmap:"Roadmap & jadwal",seleksi:"Strategi seleksi",kampus:"Kampus tujuan",resources:"Sumber belajar"};
+function go(id){document.body.classList.toggle('theme-ridho',id==='ridho');document.body.classList.toggle('theme-jupril',id==='jupril');document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id===id));document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.page===id));document.getElementById('crumb').textContent=labels[id]||'Beranda';window.scrollTo({top:0,behavior:'smooth'});history.replaceState(null,'','#'+id)}
+document.querySelectorAll('.navbtn').forEach(b=>b.addEventListener('click',()=>go(b.dataset.page)));
+function setupChecks(id,key,total){const box=document.getElementById('check-'+id);if(!box)return;const inputs=[...box.querySelectorAll('input')];let saved=[];try{saved=JSON.parse(localStorage.getItem(key)||'[]')}catch(e){}inputs.forEach((el,i)=>{el.checked=saved.includes(i);el.addEventListener('change',()=>{const arr=inputs.map((x,j)=>x.checked?j:null).filter(x=>x!==null);localStorage.setItem(key,JSON.stringify(arr));update()})});function update(){const n=inputs.filter(x=>x.checked).length;document.getElementById('bar-'+id).style.width=(n/total*100)+'%';document.getElementById('count-'+id).textContent=n+' dari '+total+' target selesai · progres tersimpan di browser perangkat ini'}update()}
+setupChecks('ridho','ruangArahRidho',9);setupChecks('jupril','ruangArahJupril',10);
+const initial=location.hash.slice(1);if(labels[initial])go(initial);
+</script>
+</body>
+</html>
